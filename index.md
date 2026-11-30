@@ -18,6 +18,11 @@ include-after: |
 ## [Syllabus](./syllabus/index.html)
 
 
+## Week 15 (11/30) — Qualifying Exam
+* [Slides](./slides/ist-590-slides-2026-11-30/ist-590-slides-2026-11-30.html)
+
+## Week 14 (11/23) — No Class (Thanksgiving Holidays)
+
 ## Week 13 (11/16) — Working with Your Advisor (Guest Lecture by [Shomir Wilson](https://shomir.net/))
 
 ## Week 12 (11/09) — Mental Health and Wellbeing During PhD
