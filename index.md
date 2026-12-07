@@ -18,6 +18,10 @@ include-after: |
 ## [Syllabus](./syllabus/index.html)
 
 
+## Week 15 (12/07) — Conclusion and Looking Ahead
+* [Slides](./slides/ist-590-slides-2026-12-07/ist-590-slides-2026-12-07.html)
+
+
 ## Week 15 (11/30) — Qualifying Exam
 * [Slides](./slides/ist-590-slides-2026-11-30/ist-590-slides-2026-11-30.html)
 
